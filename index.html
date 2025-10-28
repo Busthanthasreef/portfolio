@@ -754,7 +754,7 @@
                     </div>
 
                     <div class="col-12 text-center">
-                      <button type="submit" class="btn btn-primary rounded-pill">Send Message</button>
+                      <button type="submit" class="btn btn-primary rounded-pill" onclick="clkd()">Send Message</button>
                     </div>
                   </div>
                 </form>
@@ -785,9 +785,12 @@
           e.preventDefault();
         }
 
-        if (message.length < 10) {
-          alert("Message should be at least 10 characters long.");
+        if (message.length < 4) {
+          alert("Message should be at least 4 characters long.");
           e.preventDefault();
+        }
+        function clkd(){
+            this.reset();
         }
       });
     </script>
